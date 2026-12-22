@@ -1,0 +1,43 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": {
+    "min": 2,
+    "max": 5
+   },
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "omniverso:ficha",
+     "weight": 10
+    },
+    {
+     "type": "minecraft:item",
+     "name": "omniverso:estelar_comida",
+     "weight": 8
+    },
+    {
+     "type": "minecraft:item",
+     "name": "omniverso:estelar_suelo",
+     "weight": 4
+    },
+    {
+     "type": "minecraft:item",
+     "name": "omniverso:estelar_arma",
+     "weight": 2
+    },
+    {
+     "type": "minecraft:item",
+     "name": "omniverso:estelar_poder",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "omniverso:estelar_reliquia",
+     "weight": 2
+    }
+   ]
+  }
+ ]
+}

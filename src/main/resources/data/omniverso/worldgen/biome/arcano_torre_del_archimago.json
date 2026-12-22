@@ -1,0 +1,118 @@
+{
+ "has_precipitation": true,
+ "temperature": 0.5,
+ "downfall": 0.5,
+ "creature_spawn_probability": 0.12,
+ "spawners": {
+  "monster": [
+   {
+    "type": "omniverso:arcano_villano",
+    "weight": 50,
+    "minCount": 1,
+    "maxCount": 2
+   }
+  ],
+  "creature": [
+   {
+    "type": "omniverso:arcano_guia",
+    "weight": 6,
+    "minCount": 1,
+    "maxCount": 2
+   },
+   {
+    "type": "omniverso:arcano_mercader",
+    "weight": 6,
+    "minCount": 1,
+    "maxCount": 2
+   },
+   {
+    "type": "omniverso:arcano_constructor",
+    "weight": 6,
+    "minCount": 1,
+    "maxCount": 2
+   },
+   {
+    "type": "omniverso:arcano_guardian",
+    "weight": 6,
+    "minCount": 1,
+    "maxCount": 2
+   },
+   {
+    "type": "omniverso:arcano_explorador",
+    "weight": 6,
+    "minCount": 1,
+    "maxCount": 2
+   },
+   {
+    "type": "omniverso:arcano_habitante",
+    "weight": 12,
+    "minCount": 1,
+    "maxCount": 2
+   }
+  ],
+  "ambient": [],
+  "axolotls": [],
+  "underground_water_creature": [],
+  "water_creature": [],
+  "water_ambient": [],
+  "misc": []
+ },
+ "spawn_costs": {},
+ "carvers": {
+  "air": [
+   "minecraft:cave"
+  ]
+ },
+ "features": [
+  [],
+  [],
+  [],
+  [],
+  [
+   "omniverso:estructura_arcano"
+  ],
+  [],
+  [
+   "minecraft:ore_dirt",
+   "minecraft:ore_gravel",
+   "minecraft:ore_coal_upper",
+   "minecraft:ore_coal_lower",
+   "minecraft:ore_iron_upper",
+   "minecraft:ore_iron_middle",
+   "minecraft:ore_iron_small",
+   "minecraft:ore_gold",
+   "minecraft:ore_redstone",
+   "minecraft:ore_diamond",
+   "minecraft:ore_lapis",
+   "minecraft:ore_copper"
+  ],
+  [],
+  [],
+  [
+   "minecraft:trees_taiga",
+   "minecraft:brown_mushroom_normal",
+   "minecraft:red_mushroom_normal"
+  ],
+  []
+ ],
+ "effects": {
+  "sky_color": 9535743,
+  "fog_color": 9535743,
+  "water_color": 6185166,
+  "water_fog_color": 6185166,
+  "grass_color": 3869863,
+  "foliage_color": 5099253,
+  "mood_sound": {
+   "sound": "minecraft:ambient.cave",
+   "tick_delay": 6000,
+   "block_search_extent": 8,
+   "offset": 2.0
+  },
+  "music": {
+   "sound": "omniverso:music.arcano",
+   "min_delay": 1200,
+   "max_delay": 4800,
+   "replace_current_music": true
+  }
+ }
+}

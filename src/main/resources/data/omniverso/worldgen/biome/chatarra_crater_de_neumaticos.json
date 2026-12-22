@@ -1,0 +1,114 @@
+{
+ "has_precipitation": false,
+ "temperature": 1.5,
+ "downfall": 0.5,
+ "creature_spawn_probability": 0.12,
+ "spawners": {
+  "monster": [
+   {
+    "type": "omniverso:chatarra_villano",
+    "weight": 50,
+    "minCount": 1,
+    "maxCount": 2
+   }
+  ],
+  "creature": [
+   {
+    "type": "omniverso:chatarra_guia",
+    "weight": 6,
+    "minCount": 1,
+    "maxCount": 2
+   },
+   {
+    "type": "omniverso:chatarra_mercader",
+    "weight": 6,
+    "minCount": 1,
+    "maxCount": 2
+   },
+   {
+    "type": "omniverso:chatarra_constructor",
+    "weight": 6,
+    "minCount": 1,
+    "maxCount": 2
+   },
+   {
+    "type": "omniverso:chatarra_guardian",
+    "weight": 6,
+    "minCount": 1,
+    "maxCount": 2
+   },
+   {
+    "type": "omniverso:chatarra_explorador",
+    "weight": 6,
+    "minCount": 1,
+    "maxCount": 2
+   },
+   {
+    "type": "omniverso:chatarra_habitante",
+    "weight": 12,
+    "minCount": 1,
+    "maxCount": 2
+   }
+  ],
+  "ambient": [],
+  "axolotls": [],
+  "underground_water_creature": [],
+  "water_creature": [],
+  "water_ambient": [],
+  "misc": []
+ },
+ "spawn_costs": {},
+ "carvers": {
+  "air": [
+   "minecraft:cave"
+  ]
+ },
+ "features": [
+  [],
+  [],
+  [],
+  [],
+  [
+   "omniverso:estructura_chatarra"
+  ],
+  [],
+  [
+   "minecraft:ore_dirt",
+   "minecraft:ore_gravel",
+   "minecraft:ore_coal_upper",
+   "minecraft:ore_coal_lower",
+   "minecraft:ore_iron_upper",
+   "minecraft:ore_iron_middle",
+   "minecraft:ore_iron_small",
+   "minecraft:ore_gold",
+   "minecraft:ore_redstone",
+   "minecraft:ore_diamond",
+   "minecraft:ore_lapis",
+   "minecraft:ore_copper"
+  ],
+  [],
+  [],
+  [],
+  []
+ ],
+ "effects": {
+  "sky_color": 15911040,
+  "fog_color": 15911040,
+  "water_color": 7041116,
+  "water_fog_color": 7041116,
+  "grass_color": 14317858,
+  "foliage_color": 11122897,
+  "mood_sound": {
+   "sound": "minecraft:ambient.cave",
+   "tick_delay": 6000,
+   "block_search_extent": 8,
+   "offset": 2.0
+  },
+  "music": {
+   "sound": "omniverso:music.chatarra",
+   "min_delay": 1200,
+   "max_delay": 4800,
+   "replace_current_music": true
+  }
+ }
+}

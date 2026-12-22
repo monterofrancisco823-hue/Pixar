@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "PF"
+ ],
+ "key": {
+  "P": {
+   "item": "minecraft:paper"
+  },
+  "F": {
+   "item": "omniverso:ficha"
+  }
+ },
+ "result": {
+  "item": "omniverso:codice",
+  "count": 1
+ }
+}

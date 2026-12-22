@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " D ",
+  "III",
+  "F F"
+ ],
+ "key": {
+  "D": {
+   "item": "minecraft:yellow_dye"
+  },
+  "I": {
+   "item": "minecraft:iron_ingot"
+  },
+  "F": {
+   "item": "omniverso:ficha"
+  }
+ },
+ "result": {
+  "item": "omniverso:kart_dorado",
+  "count": 1
+ }
+}

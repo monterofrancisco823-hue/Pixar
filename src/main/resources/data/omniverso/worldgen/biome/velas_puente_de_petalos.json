@@ -1,0 +1,116 @@
+{
+ "has_precipitation": true,
+ "temperature": 0.6,
+ "downfall": 0.5,
+ "creature_spawn_probability": 0.12,
+ "spawners": {
+  "monster": [
+   {
+    "type": "omniverso:velas_villano",
+    "weight": 50,
+    "minCount": 1,
+    "maxCount": 2
+   }
+  ],
+  "creature": [
+   {
+    "type": "omniverso:velas_guia",
+    "weight": 6,
+    "minCount": 1,
+    "maxCount": 2
+   },
+   {
+    "type": "omniverso:velas_mercader",
+    "weight": 6,
+    "minCount": 1,
+    "maxCount": 2
+   },
+   {
+    "type": "omniverso:velas_constructor",
+    "weight": 6,
+    "minCount": 1,
+    "maxCount": 2
+   },
+   {
+    "type": "omniverso:velas_guardian",
+    "weight": 6,
+    "minCount": 1,
+    "maxCount": 2
+   },
+   {
+    "type": "omniverso:velas_explorador",
+    "weight": 6,
+    "minCount": 1,
+    "maxCount": 2
+   },
+   {
+    "type": "omniverso:velas_habitante",
+    "weight": 12,
+    "minCount": 1,
+    "maxCount": 2
+   }
+  ],
+  "ambient": [],
+  "axolotls": [],
+  "underground_water_creature": [],
+  "water_creature": [],
+  "water_ambient": [],
+  "misc": []
+ },
+ "spawn_costs": {},
+ "carvers": {
+  "air": [
+   "minecraft:cave"
+  ]
+ },
+ "features": [
+  [],
+  [],
+  [],
+  [],
+  [
+   "omniverso:estructura_velas"
+  ],
+  [],
+  [
+   "minecraft:ore_dirt",
+   "minecraft:ore_gravel",
+   "minecraft:ore_coal_upper",
+   "minecraft:ore_coal_lower",
+   "minecraft:ore_iron_upper",
+   "minecraft:ore_iron_middle",
+   "minecraft:ore_iron_small",
+   "minecraft:ore_gold",
+   "minecraft:ore_redstone",
+   "minecraft:ore_diamond",
+   "minecraft:ore_lapis",
+   "minecraft:ore_copper"
+  ],
+  [],
+  [],
+  [
+   "minecraft:flower_flower_forest"
+  ],
+  []
+ ],
+ "effects": {
+  "sky_color": 2233663,
+  "fog_color": 2233663,
+  "water_color": 2074528,
+  "water_fog_color": 2074528,
+  "grass_color": 6431640,
+  "foliage_color": 12677152,
+  "mood_sound": {
+   "sound": "minecraft:ambient.cave",
+   "tick_delay": 6000,
+   "block_search_extent": 8,
+   "offset": 2.0
+  },
+  "music": {
+   "sound": "omniverso:music.velas",
+   "min_delay": 1200,
+   "max_delay": 4800,
+   "replace_current_music": true
+  }
+ }
+}

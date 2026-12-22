@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "omniverso:item/sazon_guardian_huevo"
+ }
+}

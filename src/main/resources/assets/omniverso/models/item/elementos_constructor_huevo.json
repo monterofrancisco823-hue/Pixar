@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "omniverso:item/elementos_constructor_huevo"
+ }
+}

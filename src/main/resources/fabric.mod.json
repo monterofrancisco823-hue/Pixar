@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "omniverso",
+  "version": "${version}",
+  "name": "Omniverso Infinito",
+  "description": "15 mundos originales, 150 regiones, 105 habitantes, misiones, historia, crisis y karts.",
+  "authors": ["monterofrancisco823-hue"],
+  "license": "MIT",
+  "icon": "assets/omniverso/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.omniverso.Omniverso"],
+    "client": ["dev.omniverso.client.OmniversoClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,122 @@
+{
+ "music.desvan": {
+  "sounds": [
+   {
+    "name": "omniverso:music/desvan",
+    "stream": true
+   }
+  ]
+ },
+ "music.asfalto": {
+  "sounds": [
+   {
+    "name": "omniverso:music/asfalto",
+    "stream": true
+   }
+  ]
+ },
+ "music.animo": {
+  "sounds": [
+   {
+    "name": "omniverso:music/animo",
+    "stream": true
+   }
+  ]
+ },
+ "music.velas": {
+  "sounds": [
+   {
+    "name": "omniverso:music/velas",
+    "stream": true
+   }
+  ]
+ },
+ "music.chatarra": {
+  "sounds": [
+   {
+    "name": "omniverso:music/chatarra",
+    "stream": true
+   }
+  ]
+ },
+ "music.arrecife": {
+  "sounds": [
+   {
+    "name": "omniverso:music/arrecife",
+    "stream": true
+   }
+  ]
+ },
+ "music.bruma": {
+  "sounds": [
+   {
+    "name": "omniverso:music/bruma",
+    "stream": true
+   }
+  ]
+ },
+ "music.elementos": {
+  "sounds": [
+   {
+    "name": "omniverso:music/elementos",
+    "stream": true
+   }
+  ]
+ },
+ "music.pesadillas": {
+  "sounds": [
+   {
+    "name": "omniverso:music/pesadillas",
+    "stream": true
+   }
+  ]
+ },
+ "music.arcano": {
+  "sounds": [
+   {
+    "name": "omniverso:music/arcano",
+    "stream": true
+   }
+  ]
+ },
+ "music.prodigio": {
+  "sounds": [
+   {
+    "name": "omniverso:music/prodigio",
+    "stream": true
+   }
+  ]
+ },
+ "music.sazon": {
+  "sounds": [
+   {
+    "name": "omniverso:music/sazon",
+    "stream": true
+   }
+  ]
+ },
+ "music.diminuto": {
+  "sounds": [
+   {
+    "name": "omniverso:music/diminuto",
+    "stream": true
+   }
+  ]
+ },
+ "music.estelar": {
+  "sounds": [
+   {
+    "name": "omniverso:music/estelar",
+    "stream": true
+   }
+  ]
+ },
+ "music.selva": {
+  "sounds": [
+   {
+    "name": "omniverso:music/selva",
+    "stream": true
+   }
+  ]
+ }
+}
